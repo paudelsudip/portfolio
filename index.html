@@ -38,8 +38,8 @@
           src="images/profile.png"
           alt="Profile Image"
         />
-        <h1 class="sidebar__name">Bidur Sapkota</h1>
-        <h2 class="sidebar__job">Developer <span>in Nepal</span></h2>
+        <h1 class="sidebar__name">Sudip Paudel</h1>
+        <h2 class="sidebar__job">Electronics Engineer <span>in Nepal</span></h2>
 
         <ul class="sidebar__list">
           <li class="sidebar__list__item">
@@ -57,8 +57,8 @@
         </ul>
 
         <p class="sidebar__copyright">
-          &copy; 2024 All rights reserved | Made with &#128150; by
-          <span>Bidur</span>
+          &copy; 2026 All rights reserved | Made with &#128150; by
+          <span>Sudip</span>
         </p>
       </div>
     </nav>
@@ -258,5 +258,11 @@
       <span>10</span>
       <span>partners</span>
     </section>
+    <script>
+      const hamburger = document.getElementById("hamburger");
+      hamburger.addEventListener("click", () => {
+        hamburger.classList.toggle("sidebar__hamburger__translate");
+      });
+    </script>
   </body>
 </html>
